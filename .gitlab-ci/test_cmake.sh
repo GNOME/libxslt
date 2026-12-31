@@ -2,7 +2,7 @@
 
 set -e
 
-git clone --depth 1 https://gitlab.gnome.org/GNOME/libxml2.git libxml2-source
+git clone --depth 1 --branch v2.14.6 https://gitlab.gnome.org/GNOME/libxml2.git libxml2-source
 cmake "$@" \
     -DBUILD_SHARED_LIBS=$BUILD_SHARED_LIBS \
     -DCMAKE_INSTALL_PREFIX=libxml2-install \
