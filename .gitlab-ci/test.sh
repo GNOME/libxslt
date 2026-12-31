@@ -2,7 +2,7 @@
 
 set -e
 
-git clone --depth 1 https://gitlab.gnome.org/GNOME/libxml2.git
+git clone --depth 1 --branch v2.14.6 https://gitlab.gnome.org/GNOME/libxml2.git
 cd libxml2
 sh autogen.sh $CONFIG
 make -j$(nproc)
