@@ -56,6 +56,7 @@ clang:msan:
     CHERE_INVOKING: "yes"
   before_script:
     - $Env:Path="C:\msys64\usr\bin;$Env:Path"
+    - pacman --noconfirm -Syu ; $global:LASTEXITCODE = 0
     - bash -lc 'sh .gitlab-ci/setup_mingw.sh autotools'
   script:
     - bash -lc 'sh .gitlab-ci/test.sh'
