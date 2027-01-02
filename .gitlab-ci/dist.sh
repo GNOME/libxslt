@@ -3,7 +3,7 @@
 set -e
 
 LIBXML2_PREFIX="$CI_PROJECT_DIR/libxml2/install"
-git clone --depth 1 https://gitlab.gnome.org/GNOME/libxml2.git
+git clone --depth 1 --branch v2.14.6 https://gitlab.gnome.org/GNOME/libxml2.git
 cd libxml2
 sh autogen.sh --prefix="$LIBXML2_PREFIX"
 make -j$(nproc)
